@@ -1,0 +1,10 @@
+************   STAR RENT   **************
+Nama                : kiki
+Nomor telepon       : 6782345
+Alamat              : yusdfhj
+NIK                 : 6782345
+Lama meminjam       :   9
+Motor yang dipinjam : Honda BeAT
+
+===JUMLAH YANG HARUS DIBAYAR: Rp 360.000===
+*****************************************
